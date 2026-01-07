@@ -1,0 +1,33 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Env and secrets
+.env
+.env.*
+
+# Tests and coverage
+coverage/
+
+# Tooling caches
+.cache/
+.parcel-cache/
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
